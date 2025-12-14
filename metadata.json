@@ -1,0 +1,5 @@
+{
+  "name": "QuizMaster AI",
+  "description": "A modern, colorful subject-wise quiz application. Features Excel import/export, dynamic theming, and AI-powered question generation using Gemini.",
+  "requestFramePermissions": []
+}
